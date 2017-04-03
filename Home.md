@@ -1,5 +1,3 @@
-Welcome to the sw-project wiki!
-
 # Defines
 - 낙타체(camelCasing) : 첫 단어는 소문자로 시작하며, 나머지 단어은 대문자로 시작하여 구분한다.
     - ex) `theNameOfVariable`, `howManyApplesIn` ...
@@ -14,6 +12,7 @@ Welcome to the sw-project wiki!
 # Rules on
 ## Commit
 - 기능에 대한 세부 내용의 변경 사항을 저장한다.
+- master 브랜치에 절대로 바로 push하지 않는다.
 - 커밋 메시지의 규칙은 다음과 같다.
 ```
 자신의 역할군 - 한 문장의 간단한 요약\n
@@ -27,12 +26,17 @@ Client - Add Skeleton Base\n
 ```
 
 ## Branch
+- master 브랜치에 절대로 바로 push하지 않는다.
 - 하나의 기능에 대해 브랜치를 생성한다.
 - 브랜치의 이름은 ASCII와 숫자로만 입력하며, 단어 사이에 하이픈(`-`)을 두어 구분한다. `dev-1.0`, `add-function`
 
 ## Pull Request
+- 항상 pull-request를 통해 master 브랜치와 작업할 수 있도록 한다.
+- 제목과 내용의 형식은 두지 않는다.
+- 작업이 끝난 브랜치는 4주 동안 삭제하지 않는다.
 
 ## Issues
+- (없음)
 
 # Coding Convention
 ## 에디터 관련 설정
