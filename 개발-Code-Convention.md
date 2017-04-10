@@ -1,0 +1,59 @@
+# Defines
+- 낙타체(camelCasing) : 첫 단어는 소문자로 시작하며, 나머지 단어은 대문자로 시작하여 구분한다.
+    - ex) `theNameOfVariable`, `howManyApplesIn` ...
+- 파스칼체(PascalCasing) : 첫 단어는 대문자로 시작하며, 나머지 단어들도 대문자로 시작하여 구분한다.
+    - ex) `TheNameOfVariable`, `HowManyApplesIn` ...
+- 언더바체(underbar_casing) : 단어는 모두 소문자로 시작하며, 각 단어는 언더바(`_`)로 구분한다.
+    - ex) `the_name_of_varibale`, `how_many_apples_in` ...
+- 헝가리안 표기법(Hungarian Notation) : 변수명에 변수타입을 간단한 접두사로 지정한다.
+    - ex) `int iNum`, `char cLastName` ...
+    - https://en.wikipedia.org/wiki/Hungarian_notation
+
+# Coding Convention
+## 에디터 관련 설정
+- 탭 사이즈(Tab Size)의 크기는 4 로 지정한다.
+- 탭문자는 soft tabs가 아니여도 상관없다.
+
+## 파일
+- 파일명은 언더바(`_`)로 시작하지 않는다. `_main.c (X)`
+- 파일명은 ASCII와 숫자만을 이용한 언더바체로 작성한다. `file_list.txt`
+- 파일명과에 디렉토리의 이름을 포함하지 않는다. `/home/document/home_document_content.doc (X)`
+
+## 변수
+- 변수는 낙타체를 기본으로 한다.  `int theNameOfVariable = 10;`
+- 전역변수는 `g_`로 시작하며, 구조체나 클래스의 멤버 변수는 `m_`으로 시작한다.
+- 포인터나 참조표기는 타입이 아닌 변수명에 붙여적는다. `int &a = n; int *p = &n;`
+- 상수는 대문자로만 표기한다. `#define MAX_NUMBER 1000`
+
+## 구조체 및 클래스
+- 구조체와 클래스의 이름은 파스칼체로 작성한다.
+
+## 함수
+- 함수 인자와 괄호 사이에는 공백을 두지 않는다. `func(10)`, `int func(int k);`
+
+## 주석
+- 한 줄 주석인 경우, 주석 표기와 메시지 사이의 1개의 공백을 적는다. `// comments`
+- 여러 줄인 경우, 각 줄에 asterisk(`*`)를 두어 구분할 수 있도록 한다.
+
+## 예시
+```cpp
+/*
+ * File: example.cpp
+ */
+static int g_processes = 0;
+class Foo {
+private:
+    // this is data
+    int m_data;
+public:
+    Foo(int n = 0) : m_data(n) {}
+    int get() const {
+        return this.m_data;
+    }
+};
+int main(){
+    Foo bar(5);
+    printf("%d\n", bar.get());
+    return 0;
+}
+```
