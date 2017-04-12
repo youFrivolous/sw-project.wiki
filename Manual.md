@@ -1,8 +1,11 @@
 ## 컴파일과 실행
+
 컴파일 : gcc -o test test.c -lws2_32
+
 실행 : ./test.exe ip 8500 message
 
 ## 환경변수 설정
+
 Windows 환경
 - Dev C++이 설치되어 있는 경우, 시스템 설정-path 에서 C:\Program Files (x86)\Dev-Cpp\MinGW64\bin 를 추가한다.
 
